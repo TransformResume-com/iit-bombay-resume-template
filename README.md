@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/iit-bombay-resume-template?ref=github)
 
-![IIT Bombay Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a1e7f1-9235-77db-a81e-0335d9198231/1798118623299.webp)
+![IIT Bombay Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a1e7f1-9235-77db-a81e-0335d9198231/1798796717777.webp)
 
 [Download the sample PDF](iit-bombay-resume-template.pdf)
 
